@@ -10,7 +10,7 @@ The mirror adder topology is chosen for its symmetrical Pull-Up Network (PUN) an
 
 ## Project & Author Details
 
-* **Author:** Diya Tahliyani (`26250012`)
+* **Author:** Diya Tahliyani
 * **Institution:** Indian Institute of Technology Gandhinagar (IITGN)
 * **Library Name:** `VLSI_Ram_Diya`
 * **Cell Name:** `VLSI_Mirror_FA_sym`
